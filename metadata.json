@@ -1,0 +1,4 @@
+{
+  "name": "DataVision AI",
+  "description": "An intelligent Data Science dashboard that uses Gemini to automate Exploratory Data Analysis (EDA), generate dynamic visualizations from natural language, and provide actionable insights from CSV datasets."
+}
